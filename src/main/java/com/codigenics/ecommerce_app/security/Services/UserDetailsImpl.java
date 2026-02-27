@@ -1,4 +1,4 @@
-package com.codigenics.ecommerce_app.Security.Services;
+package com.codigenics.ecommerce_app.security.Services;
 
 import com.codigenics.ecommerce_app.entity.User;
 import com.fasterxml.jackson.annotation.JsonIgnore;

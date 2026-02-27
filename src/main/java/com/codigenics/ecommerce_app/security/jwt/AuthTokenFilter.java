@@ -1,4 +1,4 @@
-package com.codigenics.ecommerce_app.Security.Jwt;
+package com.codigenics.ecommerce_app.security.jwt;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

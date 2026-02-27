@@ -1,4 +1,4 @@
-package com.codigenics.ecommerce_app.Security.Jwt;
+package com.codigenics.ecommerce_app.security.jwt;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.ServletException;
