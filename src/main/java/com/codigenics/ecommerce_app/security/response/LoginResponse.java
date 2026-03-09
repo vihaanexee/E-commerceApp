@@ -15,9 +15,8 @@ public class LoginResponse {
     private String username;
     private List<String> roles;
 
-    public LoginResponse(Long id ,String userName, List<String> roles, String jwtToken) {
+    public LoginResponse(Long id ,String userName, List<String> roles) {
         this.username = userName;
         this.roles = roles;
-        this.jwtToken = jwtToken;
     }
 }
