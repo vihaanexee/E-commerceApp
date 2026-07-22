@@ -1,9 +1,15 @@
 HELP.md
+
+# Build artifacts
 target/
+build/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
 
+# IDEs
 ### STS ###
 .apt_generated
 .classpath
@@ -18,7 +24,9 @@ target/
 *.iws
 *.iml
 *.ipr
-.env
+
+### VS Code ###
+.vscode/
 
 ### NetBeans ###
 /nbproject/private/
@@ -26,9 +34,24 @@ target/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
-.vscode/
+# Environment & configs
+.env
+application-*.yml
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker/runtime
+*.pid
+*.seed
+*.pid.lock
+
+# Database dumps
+*.sql
+*.dump
